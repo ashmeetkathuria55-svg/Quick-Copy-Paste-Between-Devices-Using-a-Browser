@@ -1,0 +1,2 @@
+# Quick-Copy-Paste-Between-Devices-Using-a-Browser
+A quick copy paste workflow makes this process simple. Instead of using email drafts or messaging apps, online copy paste lets you move temporary text through your browser in seconds.The ability to copy paste anywhere is useful for testing websites, sharing commands, transferring notes, or accessing copied text on another device without manual type
